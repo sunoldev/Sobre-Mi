@@ -1,5 +1,7 @@
 # SunolDev — Portafolio profesional
 
+[![CI](https://github.com/sunoldev/Sobre-Mi/actions/workflows/ci.yml/badge.svg)](https://github.com/sunoldev/Sobre-Mi/actions/workflows/ci.yml)
+
 Portafolio de **Christian Suñol**, desarrollador de software y fundador de **Four Box**.
 
 SunolDev representa mi trabajo y experiencia como desarrollador. Four Box es la empresa desde la que impulsamos productos y soluciones tecnológicas para negocios. Ambas marcas se complementan: una presenta al profesional y la otra a la compañía.
@@ -35,7 +37,7 @@ Abre http://localhost:8000. También puedes abrir `index.html` directamente.
 python scripts/check_site.py
 ```
 
-Comprueba archivos y enlaces internos locales; no verifica la disponibilidad de servicios externos.
+Comprueba archivos y enlaces internos locales; no verifica la disponibilidad de servicios externos. La validación se ejecuta automáticamente mediante GitHub Actions en cada push a `main` y en cada pull request.
 
 ## Publicación
 
@@ -45,5 +47,12 @@ Compatible con GitHub Pages, Cloudflare Pages y otros hostings estáticos. Usa l
 
 - **SunolDev:** marca personal, perfil profesional y portafolio.
 - **Four Box:** empresa y marca comercial de productos y servicios tecnológicos.
+
+## Contacto
+
+- **GitHub:** [@sunoldev](https://github.com/sunoldev)
+- **Instagram:** [@sunoldev](https://www.instagram.com/sunoldev/)
+- **WhatsApp:** [Contactar](https://wa.me/13466819764)
+- **Email:** [csunol73@icloud.com](mailto:csunol73@icloud.com)
 
 © SunolDev.
