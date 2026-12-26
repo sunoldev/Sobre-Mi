@@ -1,69 +1,49 @@
-# Christian Suñol — Portafolio personal
+# SunolDev — Portafolio profesional
 
-Web estática de una sola página para presentar los servicios, proyectos y perfil
-profesional de Christian Suñol bajo su marca personal SunolDev, vinculado a FourBox.
+Portafolio de **Christian Suñol**, desarrollador de software y fundador de **Four Box**.
 
-## Estructura
+SunolDev representa mi trabajo y experiencia como desarrollador. Four Box es la empresa desde la que impulsamos productos y soluciones tecnológicas para negocios. Ambas marcas se complementan: una presenta al profesional y la otra a la compañía.
 
-```text
-Sobre-Mi/
-├── index.html
-├── assets/
-│   ├── css/
-│   │   ├── base.css
-│   │   ├── hero.css
-│   │   ├── projects.css
-│   │   ├── sections.css
-│   │   └── responsive.css
-│   ├── js/
-│   │   └── main.js
-│   └── images/
-├── scripts/
-│   └── check_site.py
-├── .gitignore
-├── robots.txt
-└── README.md
-```
+## Proyectos destacados
 
-## Desarrollo local
+| Proyecto | Descripción | Código |
+|---|---|---|
+| Blue Havana Real Estate | Plataforma inmobiliaria con Angular, FastAPI y Supabase. | [Repositorio](https://github.com/sunoldev/Blue-Havana-RE) |
+| FlowStock | Aplicación Flutter para inventario, cierres y reportes de ventas. | [Repositorio](https://github.com/sunoldev/Control-Inventario) |
+| Barber Check-In | Sistema de registro y recepción de clientes para barberías. | [Repositorio](https://github.com/sunoldev/barberia) |
+| IA para agricultura | Proyecto académico de ML, lógica difusa y selección genética de variables. | [Repositorio](https://github.com/sunoldev/TC_IA_Agricultura) |
 
-No requiere Node.js, dependencias de npm ni compilación.
+## Tecnologías
 
-1. Abre la carpeta Sobre-Mi con Visual Studio Code.
-2. Abre index.html directamente en el navegador, o ejecuta:
+Angular · TypeScript · Python · FastAPI · Flutter · Dart · Supabase · SQL · SQLite · APIs REST · Machine Learning
 
-```powershell
+Las tecnologías corresponden a las herramientas presentes en los proyectos publicados. Consulta cada repositorio para conocer requisitos y estado.
+
+## Ejecutar el sitio localmente
+
+Sitio estático, sin dependencias npm ni compilación:
+
+```bash
 python -m http.server 8000
 ```
 
-3. Visita http://localhost:8000
-
-## Personalización
-
-- **index.html**: textos, proyectos, servicios, metadatos SEO y contacto.
-- **base.css**: colores, tipografía, estilos globales, navegación y botones.
-- **hero.css**: presentación inicial y tecnologías.
-- **projects.css**: portafolio y tarjetas visuales.
-- **sections.css**: servicios, sobre mí, contacto y pie de página.
-- **responsive.css**: versión móvil, tablet y ajustes de accesibilidad.
-- **main.js**: menú móvil, cierre con Escape y año del pie de página.
-- **assets/images/**: christian-sunol.png, tarjeta-presentacion.png y espacio para futuras fotografías y capturas reales.
-
-Las imágenes conceptuales de los proyectos se componen con HTML y CSS y
-no son capturas reales. La tarjeta de presentación contiene los datos actualizados del titular.
+Abre http://localhost:8000. También puedes abrir `index.html` directamente.
 
 ## Validación
 
-```powershell
+```bash
 python scripts/check_site.py
 ```
 
-El script comprueba los archivos locales y enlaces internos. No comprueba
-la disponibilidad de servicios externos.
+Comprueba archivos y enlaces internos locales; no verifica la disponibilidad de servicios externos.
 
 ## Publicación
 
-El proyecto puede publicarse con GitHub Pages, Cloudflare Pages o cualquier
-hosting estático. Usa la carpeta raíz como directorio de publicación; no hay
-comando de compilación. index.html debe estar en el directorio publicado.
-Los vínculos a GitHub, WhatsApp y correo funcionan sin un backend propio.
+Compatible con GitHub Pages, Cloudflare Pages y otros hostings estáticos. Usa la raíz del repositorio como directorio de publicación.
+
+## Marcas
+
+- **SunolDev:** marca personal, perfil profesional y portafolio.
+- **Four Box:** empresa y marca comercial de productos y servicios tecnológicos.
+
+© SunolDev.
