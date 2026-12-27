@@ -1,0 +1,62 @@
+#fourbox-ai-root {
+  --fbai-accent: #d4af37;
+  --fbai-violet: #8b5cf6;
+  --fbai-bg: #101015;
+  --fbai-card: #191920;
+  --fbai-text: #f5f3f7;
+  --fbai-muted: #a7a3af;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: var(--fbai-text);
+  position: fixed;
+  left: 24px;
+  right: 24px;
+  bottom: 24px;
+  z-index: 2147483000;
+  display: flex;
+  justify-content: flex-end;
+  pointer-events: none;
+}
+#fourbox-ai-root *, #fourbox-ai-root *::before, #fourbox-ai-root *::after { box-sizing: border-box; }
+#fourbox-ai-root > * { pointer-events: auto; }
+#fourbox-ai-root [hidden] { display: none !important; }
+#fourbox-ai-root .fbai-launcher {
+  display: flex; align-items: center; gap: 10px; border: 1px solid rgba(212,175,55,.55);
+  border-radius: 999px; padding: 12px 18px 12px 13px; color: #111;
+  background: linear-gradient(135deg, var(--fbai-accent), #f5df91);
+  box-shadow: 0 12px 36px rgba(0,0,0,.35); cursor: pointer; font-weight: 750;
+}
+#fourbox-ai-root .fbai-launcher-icon { display:grid; place-items:center; width:30px; height:30px; border-radius:50%; color:white; background:var(--fbai-violet); font-size:18px; }
+#fourbox-ai-root .fbai-launcher.fbai-hidden { display:none; }
+#fourbox-ai-root .fbai-panel {
+  width: min(370px, 100%); height: min(560px, calc(100vh - 48px));
+  height: min(560px, calc(100dvh - 48px));
+  display:flex; flex-direction:column; overflow:hidden; border:1px solid rgba(212,175,55,.3);
+  border-radius:20px; background:var(--fbai-bg); box-shadow:0 18px 60px rgba(0,0,0,.5);
+}
+#fourbox-ai-root .fbai-header { display:flex; align-items:center; gap:12px; padding:17px; background:linear-gradient(110deg,#1c1b24,#211b30); border-bottom:1px solid rgba(255,255,255,.08); }
+#fourbox-ai-root .fbai-brand-mark { display:grid; place-items:center; width:40px; height:40px; border-radius:13px; color:#17131e; background:linear-gradient(135deg,var(--fbai-accent),#f3d77d); font-size:23px; }
+#fourbox-ai-root .fbai-heading { display:flex; flex:1; flex-direction:column; gap:4px; }
+#fourbox-ai-root .fbai-heading strong { font-size:14px; letter-spacing:.2px; }
+#fourbox-ai-root .fbai-heading span { color:var(--fbai-muted); font-size:11px; }
+#fourbox-ai-root .fbai-heading i { display:inline-block; width:7px; height:7px; margin-right:5px; border-radius:50%; background:#34d399; }
+#fourbox-ai-root .fbai-close { border:0; color:#d6d2dc; background:transparent; font-size:27px; cursor:pointer; line-height:1; }
+#fourbox-ai-root .fbai-messages { display:flex; flex:1; min-height:0; flex-direction:column; gap:11px; overflow-y:auto; padding:18px 14px; }
+#fourbox-ai-root .fbai-message { flex-shrink:0; max-width:88%; padding:11px 13px; border-radius:15px; font-size:13px; line-height:1.5; white-space:pre-wrap; overflow-wrap:anywhere; }
+#fourbox-ai-root .fbai-bot { align-self:flex-start; color:#e9e6ee; background:#22212b; border:1px solid rgba(255,255,255,.05); border-bottom-left-radius:5px; }
+#fourbox-ai-root .fbai-user { align-self:flex-end; color:#17131e; background:linear-gradient(135deg,var(--fbai-accent),#efda9a); border-bottom-right-radius:5px; }
+#fourbox-ai-root .fbai-typing { color:var(--fbai-muted); font-style:italic; }
+#fourbox-ai-root .fbai-form { display:flex; gap:8px; padding:12px; border-top:1px solid rgba(255,255,255,.08); }
+#fourbox-ai-root .fbai-form input { min-width:0; flex:1; border:1px solid #35323e; outline:none; border-radius:12px; padding:12px; color:var(--fbai-text); background:var(--fbai-card); font:inherit; font-size:13px; }
+#fourbox-ai-root .fbai-form input:focus { border-color:var(--fbai-violet); }
+#fourbox-ai-root .fbai-form button { width:43px; border:0; border-radius:12px; color:#17131e; background:var(--fbai-accent); font-size:20px; cursor:pointer; }
+#fourbox-ai-root .fbai-form button:disabled { opacity:.5; cursor:wait; }
+#fourbox-ai-root .fbai-footnote { padding:0 12px 10px; color:#777380; text-align:center; font-size:10px; }
+#fourbox-ai-root .fbai-sr-only { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
+@media (max-width: 480px) {
+  #fourbox-ai-root { left:12px; right:12px; bottom:12px; bottom:max(12px, env(safe-area-inset-bottom)); }
+  #fourbox-ai-root .fbai-panel {
+    height:min(560px, calc(100vh - 24px));
+    height:min(560px, calc(100dvh - 12px - max(12px, env(safe-area-inset-bottom))));
+  }
+  #fourbox-ai-root .fbai-form input { font-size:16px; }
+}

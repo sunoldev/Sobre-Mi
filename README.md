@@ -43,6 +43,12 @@ Comprueba archivos y enlaces internos locales; no verifica la disponibilidad de 
 
 Compatible con GitHub Pages, Cloudflare Pages y otros hostings estáticos. Usa la raíz del repositorio como directorio de publicación.
 
+## Four Box AI
+
+El asistente utiliza FastAPI en `backend/`, un widget reutilizable en `widget/`
+y una base de conocimiento Markdown en `backend/app/knowledge/`. Sigue la
+[guía de instalación](README-INSTALACION.md) para probarlo y publicar el backend.
+
 ## Marcas
 
 - **SunolDev:** marca personal, perfil profesional y portafolio.
