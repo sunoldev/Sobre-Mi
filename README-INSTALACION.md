@@ -25,7 +25,7 @@ Abre http://127.0.0.1:5500 y pulsa «¿Hablamos?». Repite la copia en un direct
 
 Publica únicamente `index.html`, `robots.txt`, `assets/` y `widget/` en el hosting estático. Configura el backend como servicio Python independiente con `backend/` como directorio raíz, `pip install -r requirements.txt` para instalar y `uvicorn app.main:app --host 0.0.0.0 --port $PORT` como comando de inicio en un entorno que inyecte `PORT`. Guarda las variables del proveedor en el gestor de secretos del servicio.
 
-El portafolio lleva `data-api-url="/"` y espera un proxy HTTPS que reenvíe `POST /api/v1/chat` a FastAPI. Si el hosting solo sirve archivos, configura `data-api-url` con la URL base HTTPS real del backend y agrega el origen exacto del portafolio a `ALLOWED_ORIGINS` en el servidor. Los orígenes se separan por comas y se escriben sin barra final. Comprueba `/health` y prueba un mensaje desde el dominio publicado.
+El portafolio usa `data-api-url="https://sobre-mi-jr0b.onrender.com"` y envía `POST /api/v1/chat` a Render. En Render, `ALLOWED_ORIGINS` debe incluir `https://sobre-mi.csunol73.workers.dev`. Si cambias de dominio, actualiza el origen permitido o la URL del backend según corresponda. Separa los orígenes por comas y escríbelos sin barra final. Comprueba `/health` y prueba un mensaje desde el dominio publicado.
 
 ## Usar el widget en otra web
 
