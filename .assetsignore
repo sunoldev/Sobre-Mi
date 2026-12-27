@@ -1,0 +1,9 @@
+# Only publish the static portfolio and the widget.
+/*
+!/index.html
+!/robots.txt
+!/assets/
+!/widget/
+
+# Ignore local files even inside public directories.
+.*
